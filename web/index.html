@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonar Protocol — simulation demo</title>
+<meta name="description" content="Interactive simulation of discovery by ping and echo: active sonar, passive listening, thermocline refraction, exposure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Sonar Protocol</h1>
+  <p class="tagline">Discovery by ping and echo. Active sonar reveals topology but announces you; passive listening stays stealthy; a thermocline refracts signals; silent running trades knowledge for safety.</p>
+  <p class="sim-label"><strong>Simulation.</strong> This page is a toy simulation of the model in the project contract — seeded nodes, simplified hearing and exposure rules. It is not a real network, not real sonar, and makes no measurement of anything outside this page.</p>
+</header>
+
+<main>
+  <section class="stage" aria-label="Simulation field">
+    <div id="loading" class="loading" role="status">Loading simulation…</div>
+    <canvas id="field" width="900" height="620" tabindex="0" role="img"
+      aria-label="Canvas simulation field: surface and deep nodes separated by a thermocline band, with an observer, an adversary listener, ping rings and echoes. Discovered nodes are ringed; hidden nodes are faint and shown for simulation viewing only."></canvas>
+    <p class="legend">
+      <span><i class="sw surface"></i> surface node</span>
+      <span><i class="sw deep"></i> deep node</span>
+      <span><i class="sw known"></i> discovered (ringed)</span>
+      <span><i class="sw hidden"></i> hidden (faint, simulation view only)</span>
+      <span><i class="sw observer"></i> observer (you)</span>
+      <span><i class="sw adversary"></i> adversary listener</span>
+      <span><i class="sw thermo"></i> thermocline band</span>
+    </p>
+  </section>
+
+  <aside class="panel" aria-label="Controls and counters">
+    <fieldset>
+      <legend>Strategy</legend>
+      <div class="strategies" role="radiogroup" aria-label="Discovery strategy">
+        <button type="button" data-strategy="active" aria-pressed="false">Active ping</button>
+        <button type="button" data-strategy="passive" aria-pressed="true">Passive listen</button>
+        <button type="button" data-strategy="mixed" aria-pressed="false">Mixed</button>
+        <button type="button" data-strategy="silent" aria-pressed="false">Silent running</button>
+        <button type="button" data-strategy="gossip" aria-pressed="false">Gossip</button>
+        <button type="button" data-strategy="registry" aria-pressed="false">Registry</button>
+      </div>
+      <p id="strategy-note" class="note"></p>
+    </fieldset>
+
+    <div class="controls">
+      <button type="button" id="play">Pause</button>
+      <button type="button" id="step">Step one tick</button>
+      <button type="button" id="ping">Ping now</button>
+      <button type="button" id="reset">Reset world</button>
+    </div>
+
+    <label class="slider">Ping power
+      <input type="range" id="power" min="1" max="10" step="1" value="6">
+      <output id="power-out" for="power">6 of 10</output>
+    </label>
+    <label class="seed">Seed
+      <input type="number" id="seed" value="42" min="1" max="999999">
+    </label>
+
+    <section class="counters" aria-label="Counters">
+      <h2>Counters</h2>
+      <div id="live" aria-live="polite">
+        <p id="coverage">Coverage: 0% (0 of 48 nodes discovered)</p>
+        <p id="error">Mean position error of discovered nodes: —</p>
+        <p id="tick">Tick: 0 · Pings sent: 0 · Messages sent: 0</p>
+        <p id="exposure-text">Exposure: 0% — stealthy, adversary has no fix on you.</p>
+        <p id="compromised" class="compromised" hidden>Compromised: exposure is at or above 90%. The adversary has a firing-quality fix — in protocol terms, your identity and location are burned. Go silent and let exposure decay.</p>
+      </div>
+      <div class="meter" role="meter" id="exposure-meter" aria-label="Exposure meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="exposure-fill"></div>
+        <span class="meter-mark" aria-hidden="true">90% compromised line</span>
+      </div>
+      <p class="note">Exposure is the adversary&rsquo;s fix quality on the observer, from 0% to 100%. Pinging raises it — more for higher power and a closer adversary. Silence decays it.</p>
+    </section>
+
+    <section class="how">
+      <h2>How to read this</h2>
+      <ul>
+        <li><strong>Active:</strong> every ping echoes back from nodes in range, so topology appears fast — but the ping is loud and the adversary hears it from much farther away.</li>
+        <li><strong>Passive:</strong> you only hear nodes that happen to emit. No exposure, but slow, biased toward chatty surface nodes; silent deep nodes stay hidden.</li>
+        <li><strong>Thermocline:</strong> hearing across the band is much less likely and bearing error is larger, so deep nodes hide from a surface observer.</li>
+        <li><strong>Gossip / registry baselines:</strong> gossip is fast but queries are visible and entries go stale; a registry is complete and accurate instantly, but it knows exactly who asked.</li>
+      </ul>
+      <p class="note">Keyboard: <kbd>Space</kbd> play/pause, <kbd>P</kbd> ping now, <kbd>1</kbd>–<kbd>6</kbd> choose strategy, <kbd>R</kbd> reset. Reduced-motion preferences pause the sweep animation.</p>
+    </section>
+  </aside>
+</main>
+
+<footer>
+  <p>Sonar Protocol — simulation demo. Honest limits: the thermocline and exposure models are toys; registry and gossip usually win on raw discovery, and active sonar&rsquo;s cost is exposure.</p>
+</footer>
+<script src="sonar.js"></script>
+</body>
+</html>
