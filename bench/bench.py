@@ -36,16 +36,15 @@ STRATEGIES = ["active", "passive", "mixed", "silent", "gossip", "registry"]
 # actually accepts, and the results file for what was really applied.
 SCENARIOS = {
     "calm": {},
-    "chatty": {"emit_probability": 0.30},
-    "quiet-deep": {"emit_probability": 0.02, "deep_fraction": 0.80},
+    "chatty": {"emission_rate": 3.0},
+    "quiet-deep": {"emission_rate": 0.2, "deep_fraction": 0.80},
     "adversary-close": {"adversary_distance": 15.0},
 }
 
 # Aliases the core might use for the same concepts. When the core exposes a
 # named parameter, the first alias it recognises wins.
 PARAM_ALIASES = {
-    "emit_probability": ("emit_probability", "emission_probability",
-                         "emit_prob", "emission_prob", "chattiness"),
+    "emission_rate": ("emission_rate",),
     "deep_fraction": ("deep_fraction", "fraction_deep", "deep_ratio"),
     "adversary_distance": ("adversary_distance", "adversary_range",
                            "adversary_dist"),
