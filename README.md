@@ -70,7 +70,7 @@ at smaller scale.
 git clone https://github.com/GeltraxGT/sonar-protocol.git
 cd sonar-protocol
 ./bin/sonar demo          # one run per strategy, human-readable
-./bin/sonar sim active    # JSON metrics for one strategy
+./bin/sonar sim --strategy registry   # JSON metrics for one strategy
 ./bin/sonar bench         # regenerate bench/results.json
 python3 -m unittest discover -s tests -v
 ```
