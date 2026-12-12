@@ -1,0 +1,2784 @@
+{
+  "cells": {
+    "adversary-close/active": {
+      "compromised_rate": 1.0,
+      "coverage": 0.871667,
+      "final_exposure": 0.912431,
+      "mean_position_error": 1.831754,
+      "messages_sent": 11.0,
+      "peak_exposure": 0.912431,
+      "seeds": 10,
+      "t50": 2.9,
+      "t90": 100.0,
+      "t90_reached_rate": 0.4
+    },
+    "adversary-close/gossip": {
+      "compromised_rate": 0.0,
+      "coverage": 0.706667,
+      "final_exposure": 0.189408,
+      "mean_position_error": 5.285196,
+      "messages_sent": 15.0,
+      "peak_exposure": 0.189408,
+      "seeds": 10,
+      "t50": 91.8,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "adversary-close/mixed": {
+      "compromised_rate": 0.0,
+      "coverage": 0.716667,
+      "final_exposure": 0.103247,
+      "mean_position_error": 2.221699,
+      "messages_sent": 5.0,
+      "peak_exposure": 0.103247,
+      "seeds": 10,
+      "t50": 30.2,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "adversary-close/passive": {
+      "compromised_rate": 0.0,
+      "coverage": 0.346667,
+      "final_exposure": 0.0,
+      "mean_position_error": 8.786741,
+      "messages_sent": 0.0,
+      "peak_exposure": 0.0,
+      "seeds": 10,
+      "t50": null,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "adversary-close/registry": {
+      "compromised_rate": 1.0,
+      "coverage": 1.0,
+      "final_exposure": 0.85,
+      "mean_position_error": 0.242379,
+      "messages_sent": 1.0,
+      "peak_exposure": 0.92,
+      "seeds": 10,
+      "t50": 1.0,
+      "t90": 1.0,
+      "t90_reached_rate": 1.0
+    },
+    "adversary-close/silent": {
+      "compromised_rate": 0.0,
+      "coverage": 0.066667,
+      "final_exposure": 0.0,
+      "mean_position_error": 6.156106,
+      "messages_sent": 0.0,
+      "peak_exposure": 0.0,
+      "seeds": 10,
+      "t50": null,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "calm/active": {
+      "compromised_rate": 0.0,
+      "coverage": 0.871667,
+      "final_exposure": 0.808174,
+      "mean_position_error": 1.831754,
+      "messages_sent": 11.0,
+      "peak_exposure": 0.808174,
+      "seeds": 10,
+      "t50": 2.9,
+      "t90": 100.0,
+      "t90_reached_rate": 0.4
+    },
+    "calm/gossip": {
+      "compromised_rate": 0.0,
+      "coverage": 0.706667,
+      "final_exposure": 0.189408,
+      "mean_position_error": 5.285196,
+      "messages_sent": 15.0,
+      "peak_exposure": 0.189408,
+      "seeds": 10,
+      "t50": 91.8,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "calm/mixed": {
+      "compromised_rate": 0.0,
+      "coverage": 0.716667,
+      "final_exposure": 0.043679,
+      "mean_position_error": 2.221699,
+      "messages_sent": 5.0,
+      "peak_exposure": 0.043679,
+      "seeds": 10,
+      "t50": 30.2,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "calm/passive": {
+      "compromised_rate": 0.0,
+      "coverage": 0.346667,
+      "final_exposure": 0.0,
+      "mean_position_error": 8.786741,
+      "messages_sent": 0.0,
+      "peak_exposure": 0.0,
+      "seeds": 10,
+      "t50": null,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "calm/registry": {
+      "compromised_rate": 1.0,
+      "coverage": 1.0,
+      "final_exposure": 0.85,
+      "mean_position_error": 0.242379,
+      "messages_sent": 1.0,
+      "peak_exposure": 0.92,
+      "seeds": 10,
+      "t50": 1.0,
+      "t90": 1.0,
+      "t90_reached_rate": 1.0
+    },
+    "calm/silent": {
+      "compromised_rate": 0.0,
+      "coverage": 0.066667,
+      "final_exposure": 0.0,
+      "mean_position_error": 6.156106,
+      "messages_sent": 0.0,
+      "peak_exposure": 0.0,
+      "seeds": 10,
+      "t50": null,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "chatty/active": {
+      "compromised_rate": 0.0,
+      "coverage": 0.873333,
+      "final_exposure": 0.808174,
+      "mean_position_error": 2.312186,
+      "messages_sent": 11.0,
+      "peak_exposure": 0.808174,
+      "seeds": 10,
+      "t50": 2.9,
+      "t90": 75.0,
+      "t90_reached_rate": 0.4
+    },
+    "chatty/gossip": {
+      "compromised_rate": 0.0,
+      "coverage": 0.748333,
+      "final_exposure": 0.189408,
+      "mean_position_error": 4.934039,
+      "messages_sent": 15.0,
+      "peak_exposure": 0.189408,
+      "seeds": 10,
+      "t50": 66.3,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "chatty/mixed": {
+      "compromised_rate": 0.0,
+      "coverage": 0.73,
+      "final_exposure": 0.043679,
+      "mean_position_error": 2.885194,
+      "messages_sent": 5.0,
+      "peak_exposure": 0.043679,
+      "seeds": 10,
+      "t50": 17.4,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "chatty/passive": {
+      "compromised_rate": 0.0,
+      "coverage": 0.423333,
+      "final_exposure": 0.0,
+      "mean_position_error": 7.203269,
+      "messages_sent": 0.0,
+      "peak_exposure": 0.0,
+      "seeds": 10,
+      "t50": 170.5,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "chatty/registry": {
+      "compromised_rate": 1.0,
+      "coverage": 1.0,
+      "final_exposure": 0.85,
+      "mean_position_error": 0.242379,
+      "messages_sent": 1.0,
+      "peak_exposure": 0.92,
+      "seeds": 10,
+      "t50": 1.0,
+      "t90": 1.0,
+      "t90_reached_rate": 1.0
+    },
+    "chatty/silent": {
+      "compromised_rate": 0.0,
+      "coverage": 0.095,
+      "final_exposure": 0.0,
+      "mean_position_error": 5.514077,
+      "messages_sent": 0.0,
+      "peak_exposure": 0.0,
+      "seeds": 10,
+      "t50": null,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "quiet-deep/active": {
+      "compromised_rate": 0.0,
+      "coverage": 0.751667,
+      "final_exposure": 0.808174,
+      "mean_position_error": 2.293936,
+      "messages_sent": 11.0,
+      "peak_exposure": 0.808174,
+      "seeds": 10,
+      "t50": 22.0,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "quiet-deep/gossip": {
+      "compromised_rate": 0.0,
+      "coverage": 0.638333,
+      "final_exposure": 0.189408,
+      "mean_position_error": 5.089822,
+      "messages_sent": 15.0,
+      "peak_exposure": 0.189408,
+      "seeds": 10,
+      "t50": 140.0,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "quiet-deep/mixed": {
+      "compromised_rate": 0.0,
+      "coverage": 0.501667,
+      "final_exposure": 0.043679,
+      "mean_position_error": 2.625691,
+      "messages_sent": 5.0,
+      "peak_exposure": 0.043679,
+      "seeds": 10,
+      "t50": 157.142857,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "quiet-deep/passive": {
+      "compromised_rate": 0.0,
+      "coverage": 0.083333,
+      "final_exposure": 0.0,
+      "mean_position_error": 11.629068,
+      "messages_sent": 0.0,
+      "peak_exposure": 0.0,
+      "seeds": 10,
+      "t50": null,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    },
+    "quiet-deep/registry": {
+      "compromised_rate": 1.0,
+      "coverage": 1.0,
+      "final_exposure": 0.85,
+      "mean_position_error": 0.242379,
+      "messages_sent": 1.0,
+      "peak_exposure": 0.92,
+      "seeds": 10,
+      "t50": 1.0,
+      "t90": 1.0,
+      "t90_reached_rate": 1.0
+    },
+    "quiet-deep/silent": {
+      "compromised_rate": 0.0,
+      "coverage": 0.006667,
+      "final_exposure": 0.0,
+      "mean_position_error": 7.02216,
+      "messages_sent": 0.0,
+      "peak_exposure": 0.0,
+      "seeds": 10,
+      "t50": null,
+      "t90": null,
+      "t90_reached_rate": 0.0
+    }
+  },
+  "note": "Simulation results from the sonar core model (SPEC.md). These numbers describe the toy model, not any real protocol, network, or physical system.",
+  "raw_runs": {
+    "adversary-close/active": [
+      {
+        "compromised": true,
+        "coverage": 0.9166666666666666,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 1.9206455089103116,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 1,
+        "t90": 100
+      },
+      {
+        "compromised": true,
+        "coverage": 0.8333333333333334,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 2.18258973320618,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": true,
+        "coverage": 0.8833333333333333,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 1.619782137817052,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": true,
+        "coverage": 0.7833333333333333,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 1.8177701940548936,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": true,
+        "coverage": 0.8833333333333333,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 1.4112288555363328,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": true,
+        "coverage": 0.8333333333333334,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 1.7357868348227614,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": true,
+        "coverage": 0.9,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 1.7587252821418604,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 1,
+        "t90": 120
+      },
+      {
+        "compromised": true,
+        "coverage": 0.85,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 1.7963396944032146,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": true,
+        "coverage": 0.9333333333333333,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 2.03489949223173,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 1,
+        "t90": 60
+      },
+      {
+        "compromised": true,
+        "coverage": 0.9,
+        "final_exposure": 0.9124305668813434,
+        "mean_position_error": 2.039769100318488,
+        "messages_sent": 11,
+        "peak_exposure": 0.9124305668813434,
+        "t50": 1,
+        "t90": 120
+      }
+    ],
+    "adversary-close/gossip": [
+      {
+        "compromised": false,
+        "coverage": 0.7666666666666667,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.782250631463574,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 66,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.4846663233484705,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.786487505150989,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.65,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.699092785449681,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.955145882169777,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.65,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.06669877523144,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6666666666666666,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.461620703412704,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.1231988358962175,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.75,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.430678320009262,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 72,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.75,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.062116148846749,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 80,
+        "t90": null
+      }
+    ],
+    "adversary-close/mixed": [
+      {
+        "compromised": false,
+        "coverage": 0.75,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 2.367485964813631,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 2.474896697213425,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8166666666666667,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 2.3273175852397343,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6666666666666666,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 2.0970065809562017,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 35,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6333333333333333,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 1.809795883016298,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 2.240869041106886,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7833333333333333,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 2.130761599725503,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7166666666666667,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 2.5095612493522226,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 2.1166399513460146,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 14,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.10324678608793886,
+        "mean_position_error": 2.1426553516171465,
+        "messages_sent": 5,
+        "peak_exposure": 0.10324678608793886,
+        "t50": 1,
+        "t90": null
+      }
+    ],
+    "adversary-close/passive": [
+      {
+        "compromised": false,
+        "coverage": 0.4,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.483350938899148,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.23333333333333334,
+        "final_exposure": 0.0,
+        "mean_position_error": 11.054702000193577,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.43333333333333335,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.064729070527537,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.26666666666666666,
+        "final_exposure": 0.0,
+        "mean_position_error": 8.022180187984748,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.3,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.69437131897668,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.25,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.105185200803136,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.43333333333333335,
+        "final_exposure": 0.0,
+        "mean_position_error": 6.822288805869127,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.36666666666666664,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.053962819299096,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.3333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.926484950433749,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.45,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.640156094418806,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      }
+    ],
+    "adversary-close/registry": [
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2678352650065143,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.20488774567167917,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.21913884733661754,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.23271440018106912,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2554489373624327,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.26925874903594216,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.235128048209034,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2716476620163697,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.22793628384684633,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.23979658794629352,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      }
+    ],
+    "adversary-close/silent": [
+      {
+        "compromised": false,
+        "coverage": 0.05,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.888001999167565,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.016666666666666666,
+        "final_exposure": 0.0,
+        "mean_position_error": 1.0941851382440808,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.03333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 1.5014039084016102,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.05,
+        "final_exposure": 0.0,
+        "mean_position_error": 11.386601392302543,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.06666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 4.920603613577007,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.03333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 2.839454221389644,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.1,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.723995697081543,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.08333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.970814631279818,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.08333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 5.251252489725639,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.15,
+        "final_exposure": 0.0,
+        "mean_position_error": 6.9847481998615,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      }
+    ],
+    "calm/active": [
+      {
+        "compromised": false,
+        "coverage": 0.9166666666666666,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 1.9206455089103116,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": 100
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8333333333333334,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.18258973320618,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8833333333333333,
+        "final_exposure": 0.8029669739762498,
+        "mean_position_error": 1.619782137817052,
+        "messages_sent": 11,
+        "peak_exposure": 0.8029669739762498,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7833333333333333,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 1.8177701940548936,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8833333333333333,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 1.4112288555363328,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8333333333333334,
+        "final_exposure": 0.8668346219627532,
+        "mean_position_error": 1.7357868348227614,
+        "messages_sent": 11,
+        "peak_exposure": 0.8668346219627532,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.9,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 1.7587252821418604,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": 120
+      },
+      {
+        "compromised": false,
+        "coverage": 0.85,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 1.7963396944032146,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.9333333333333333,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.03489949223173,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": 60
+      },
+      {
+        "compromised": false,
+        "coverage": 0.9,
+        "final_exposure": 0.8139053287390596,
+        "mean_position_error": 2.039769100318488,
+        "messages_sent": 11,
+        "peak_exposure": 0.8139053287390596,
+        "t50": 1,
+        "t90": 120
+      }
+    ],
+    "calm/gossip": [
+      {
+        "compromised": false,
+        "coverage": 0.7666666666666667,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.782250631463574,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 66,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.4846663233484705,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.786487505150989,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.65,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.699092785449681,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.955145882169777,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.65,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.06669877523144,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6666666666666666,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.461620703412704,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.1231988358962175,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.75,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.430678320009262,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 72,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.75,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.062116148846749,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 80,
+        "t90": null
+      }
+    ],
+    "calm/mixed": [
+      {
+        "compromised": false,
+        "coverage": 0.75,
+        "final_exposure": 0.04123670435344105,
+        "mean_position_error": 2.367485964813631,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344105,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.474896697213425,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8166666666666667,
+        "final_exposure": 0.042174964686616426,
+        "mean_position_error": 2.3273175852397343,
+        "messages_sent": 5,
+        "peak_exposure": 0.042174964686616426,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6666666666666666,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.0970065809562017,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 35,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6333333333333333,
+        "final_exposure": 0.04123670435344107,
+        "mean_position_error": 1.809795883016298,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344107,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.06062224431121495,
+        "mean_position_error": 2.240869041106886,
+        "messages_sent": 5,
+        "peak_exposure": 0.06062224431121495,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7833333333333333,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.130761599725503,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7166666666666667,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.5095612493522226,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.1166399513460146,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 14,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.04533435594813978,
+        "mean_position_error": 2.1426553516171465,
+        "messages_sent": 5,
+        "peak_exposure": 0.04533435594813978,
+        "t50": 1,
+        "t90": null
+      }
+    ],
+    "calm/passive": [
+      {
+        "compromised": false,
+        "coverage": 0.4,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.483350938899148,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.23333333333333334,
+        "final_exposure": 0.0,
+        "mean_position_error": 11.054702000193577,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.43333333333333335,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.064729070527537,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.26666666666666666,
+        "final_exposure": 0.0,
+        "mean_position_error": 8.022180187984748,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.3,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.69437131897668,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.25,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.105185200803136,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.43333333333333335,
+        "final_exposure": 0.0,
+        "mean_position_error": 6.822288805869127,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.36666666666666664,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.053962819299096,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.3333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.926484950433749,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.45,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.640156094418806,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      }
+    ],
+    "calm/registry": [
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2678352650065143,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.20488774567167917,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.21913884733661754,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.23271440018106912,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2554489373624327,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.26925874903594216,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.235128048209034,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2716476620163697,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.22793628384684633,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.23979658794629352,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      }
+    ],
+    "calm/silent": [
+      {
+        "compromised": false,
+        "coverage": 0.05,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.888001999167565,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.016666666666666666,
+        "final_exposure": 0.0,
+        "mean_position_error": 1.0941851382440808,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.03333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 1.5014039084016102,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.05,
+        "final_exposure": 0.0,
+        "mean_position_error": 11.386601392302543,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.06666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 4.920603613577007,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.03333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 2.839454221389644,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.1,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.723995697081543,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.08333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.970814631279818,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.08333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 5.251252489725639,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.15,
+        "final_exposure": 0.0,
+        "mean_position_error": 6.9847481998615,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      }
+    ],
+    "chatty/active": [
+      {
+        "compromised": false,
+        "coverage": 0.9166666666666666,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.39301690828269,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": 100
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8333333333333334,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.607261913002183,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8833333333333333,
+        "final_exposure": 0.8029669739762498,
+        "mean_position_error": 2.832302416935996,
+        "messages_sent": 11,
+        "peak_exposure": 0.8029669739762498,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7833333333333333,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.6825346393179417,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8833333333333333,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.2809680577003544,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.85,
+        "final_exposure": 0.8668346219627532,
+        "mean_position_error": 1.691130974503282,
+        "messages_sent": 11,
+        "peak_exposure": 0.8668346219627532,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.9,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.337612928490774,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": 80
+      },
+      {
+        "compromised": false,
+        "coverage": 0.85,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 1.939166248629757,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.9333333333333333,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.2194240029309373,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 1,
+        "t90": 40
+      },
+      {
+        "compromised": false,
+        "coverage": 0.9,
+        "final_exposure": 0.8139053287390596,
+        "mean_position_error": 2.1384397787703127,
+        "messages_sent": 11,
+        "peak_exposure": 0.8139053287390596,
+        "t50": 1,
+        "t90": 80
+      }
+    ],
+    "chatty/gossip": [
+      {
+        "compromised": false,
+        "coverage": 0.8166666666666667,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.5027792043063934,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.85,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.506422896145196,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.879503375915177,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7166666666666667,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.548840554327842,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 78,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7166666666666667,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.232997118302693,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.3328018143513765,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7833333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.889322540433533,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.468534866487058,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 81,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7666666666666667,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.236956031103617,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 50,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.742235461764171,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 54,
+        "t90": null
+      }
+    ],
+    "chatty/mixed": [
+      {
+        "compromised": false,
+        "coverage": 0.8,
+        "final_exposure": 0.04123670435344105,
+        "mean_position_error": 3.003948391583757,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344105,
+        "t50": 21,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6833333333333333,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 3.4265101227303765,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 46,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8,
+        "final_exposure": 0.042174964686616426,
+        "mean_position_error": 2.8063280403425086,
+        "messages_sent": 5,
+        "peak_exposure": 0.042174964686616426,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.65,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.904626472222491,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 31,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7,
+        "final_exposure": 0.04123670435344107,
+        "mean_position_error": 3.197645921704144,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344107,
+        "t50": 36,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7,
+        "final_exposure": 0.06062224431121495,
+        "mean_position_error": 2.331660545729092,
+        "messages_sent": 5,
+        "peak_exposure": 0.06062224431121495,
+        "t50": 18,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7833333333333333,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.872891822694517,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 1,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.7605079982661946,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 11,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.75,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.7014865640522356,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 8,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7,
+        "final_exposure": 0.04533435594813978,
+        "mean_position_error": 2.8463311655820305,
+        "messages_sent": 5,
+        "peak_exposure": 0.04533435594813978,
+        "t50": 1,
+        "t90": null
+      }
+    ],
+    "chatty/passive": [
+      {
+        "compromised": false,
+        "coverage": 0.5166666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.055386684255555,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": 189,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.4,
+        "final_exposure": 0.0,
+        "mean_position_error": 8.130861214726599,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.4666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.807637533982246,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.31666666666666665,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.512986615046778,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.3333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 6.859614381689899,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.35,
+        "final_exposure": 0.0,
+        "mean_position_error": 5.570335130145757,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.48333333333333334,
+        "final_exposure": 0.0,
+        "mean_position_error": 6.874718863392481,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.4666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 6.535419876679882,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.4,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.116252753037795,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.5,
+        "final_exposure": 0.0,
+        "mean_position_error": 6.569473522145638,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": 152,
+        "t90": null
+      }
+    ],
+    "chatty/registry": [
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2678352650065143,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.20488774567167917,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.21913884733661754,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.23271440018106912,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2554489373624327,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.26925874903594216,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.235128048209034,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2716476620163697,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.22793628384684633,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.23979658794629352,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      }
+    ],
+    "chatty/silent": [
+      {
+        "compromised": false,
+        "coverage": 0.13333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.692845220697544,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.016666666666666666,
+        "final_exposure": 0.0,
+        "mean_position_error": 3.9247710238866556,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.06666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.4700767225207905,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.06666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.8042475461458665,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.08333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 2.0219954184173674,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.06666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 7.002284828149105,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.13333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 6.373325311033789,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.08333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 5.123565055925408,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.13333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 3.9772775224149086,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.16666666666666666,
+        "final_exposure": 0.0,
+        "mean_position_error": 3.7503806666240216,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      }
+    ],
+    "quiet-deep/active": [
+      {
+        "compromised": false,
+        "coverage": 0.7833333333333333,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 1.876196451833535,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7166666666666667,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.2902328879977105,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7833333333333333,
+        "final_exposure": 0.8029669739762498,
+        "mean_position_error": 2.1463517266169467,
+        "messages_sent": 11,
+        "peak_exposure": 0.8029669739762498,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6166666666666667,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.733670456898456,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7666666666666667,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.4065199150755605,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7,
+        "final_exposure": 0.8668346219627532,
+        "mean_position_error": 2.607799278219004,
+        "messages_sent": 11,
+        "peak_exposure": 0.8668346219627532,
+        "t50": 40,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7333333333333333,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.4718093383684963,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.8,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 1.6774831091181233,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.85,
+        "final_exposure": 0.799718555678354,
+        "mean_position_error": 2.031547804192717,
+        "messages_sent": 11,
+        "peak_exposure": 0.799718555678354,
+        "t50": 20,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.7666666666666667,
+        "final_exposure": 0.8139053287390596,
+        "mean_position_error": 2.6977527795773,
+        "messages_sent": 11,
+        "peak_exposure": 0.8139053287390596,
+        "t50": 20,
+        "t90": null
+      }
+    ],
+    "quiet-deep/gossip": [
+      {
+        "compromised": false,
+        "coverage": 0.6333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.976293114001817,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.625114811705602,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.721443517149357,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.75,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.368423299391679,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6166666666666667,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 6.286740171797213,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.266349740897731,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6166666666666667,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.05855596618167,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.804633051905091,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 4.5675147777939165,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.6333333333333333,
+        "final_exposure": 0.18940810425918747,
+        "mean_position_error": 5.223150153692404,
+        "messages_sent": 15,
+        "peak_exposure": 0.18940810425918747,
+        "t50": 100,
+        "t90": null
+      }
+    ],
+    "quiet-deep/mixed": [
+      {
+        "compromised": false,
+        "coverage": 0.5333333333333333,
+        "final_exposure": 0.04123670435344105,
+        "mean_position_error": 2.1010481990128027,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344105,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.5,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.8723725743006328,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.5333333333333333,
+        "final_exposure": 0.042174964686616426,
+        "mean_position_error": 2.807128175203155,
+        "messages_sent": 5,
+        "peak_exposure": 0.042174964686616426,
+        "t50": 100,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.4,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.164626157325832,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.48333333333333334,
+        "final_exposure": 0.04123670435344107,
+        "mean_position_error": 2.4369985354178745,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344107,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.5,
+        "final_exposure": 0.06062224431121495,
+        "mean_position_error": 3.257668776072033,
+        "messages_sent": 5,
+        "peak_exposure": 0.06062224431121495,
+        "t50": 200,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.48333333333333334,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.205778309740805,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.5333333333333333,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.1116396483404363,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 200,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.55,
+        "final_exposure": 0.04123670435344104,
+        "mean_position_error": 2.746993107427888,
+        "messages_sent": 5,
+        "peak_exposure": 0.04123670435344104,
+        "t50": 150,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.5,
+        "final_exposure": 0.04533435594813978,
+        "mean_position_error": 3.5526545210809033,
+        "messages_sent": 5,
+        "peak_exposure": 0.04533435594813978,
+        "t50": 200,
+        "t90": null
+      }
+    ],
+    "quiet-deep/passive": [
+      {
+        "compromised": false,
+        "coverage": 0.016666666666666666,
+        "final_exposure": 0.0,
+        "mean_position_error": 10.399078460741022,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.05,
+        "final_exposure": 0.0,
+        "mean_position_error": 13.957344155281012,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.13333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 8.383803428355625,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.06666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 12.78968094846698,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.05,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.163828498745671,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.06666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 14.27540575996461,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.11666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 11.66341122108409,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.08333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 11.490880734521928,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.06666666666666667,
+        "final_exposure": 0.0,
+        "mean_position_error": 11.671981946724916,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.18333333333333332,
+        "final_exposure": 0.0,
+        "mean_position_error": 12.495260833626093,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      }
+    ],
+    "quiet-deep/registry": [
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2678352650065143,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.20488774567167917,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.21913884733661754,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.23271440018106912,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2554489373624327,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.26925874903594216,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.235128048209034,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.2716476620163697,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.22793628384684633,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      },
+      {
+        "compromised": true,
+        "coverage": 1.0,
+        "final_exposure": 0.85,
+        "mean_position_error": 0.23979658794629352,
+        "messages_sent": 1,
+        "peak_exposure": 0.92,
+        "t50": 1,
+        "t90": 1
+      }
+    ],
+    "quiet-deep/silent": [
+      {
+        "compromised": false,
+        "coverage": 0.016666666666666666,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.984849389482873,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.016666666666666666,
+        "final_exposure": 0.0,
+        "mean_position_error": 1.9658911039197813,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.0,
+        "final_exposure": 0.0,
+        "mean_position_error": null,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.0,
+        "final_exposure": 0.0,
+        "mean_position_error": null,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.0,
+        "final_exposure": 0.0,
+        "mean_position_error": null,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.0,
+        "final_exposure": 0.0,
+        "mean_position_error": null,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.0,
+        "final_exposure": 0.0,
+        "mean_position_error": null,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.0,
+        "final_exposure": 0.0,
+        "mean_position_error": null,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.0,
+        "final_exposure": 0.0,
+        "mean_position_error": null,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      },
+      {
+        "compromised": false,
+        "coverage": 0.03333333333333333,
+        "final_exposure": 0.0,
+        "mean_position_error": 9.115739091573445,
+        "messages_sent": 0,
+        "peak_exposure": 0.0,
+        "t50": null,
+        "t90": null
+      }
+    ]
+  },
+  "scenario_params_applied": {
+    "adversary-close": {
+      "adversary_distance": 15.0
+    },
+    "calm": {},
+    "chatty": {
+      "emission_rate": 3.0
+    },
+    "quiet-deep": {
+      "deep_fraction": 0.8,
+      "emission_rate": 0.2
+    }
+  },
+  "scenarios": [
+    "calm",
+    "chatty",
+    "quiet-deep",
+    "adversary-close"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "simulation": true,
+  "strategies": [
+    "active",
+    "passive",
+    "mixed",
+    "silent",
+    "gossip",
+    "registry"
+  ],
+  "ticks": 200
+}

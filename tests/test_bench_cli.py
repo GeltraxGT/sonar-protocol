@@ -105,10 +105,10 @@ class BenchDesign(unittest.TestCase):
         self.assertEqual(applied, {"scenario": "chatty"})
 
     def test_scenario_kwargs_named_alias(self):
-        def fake(strategy, seed, ticks=200, emit_prob=0.1, deep_fraction=0.5):
+        def fake(strategy, seed, ticks=200, emission_rate=1.0, deep_fraction=0.5):
             return {}
         kwargs, applied = bench.scenario_kwargs(fake, "quiet-deep")
-        self.assertEqual(kwargs, {"emit_prob": 0.02, "deep_fraction": 0.80})
+        self.assertEqual(kwargs, {"emission_rate": 0.2, "deep_fraction": 0.80})
         self.assertEqual(applied, kwargs)
 
     def test_scenario_kwargs_var_keyword(self):
